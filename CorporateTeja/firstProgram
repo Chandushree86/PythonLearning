@@ -1,0 +1,9 @@
+employee_name ="Chandushree"
+age = 30
+ctc = 20.5
+referral = True
+
+print("Employee details:: ")
+print(employee_name)
+print(type(employee_name))
+print(age)
